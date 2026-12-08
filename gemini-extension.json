@@ -1,0 +1,25 @@
+{
+  "name": "mcp-creator-change-monitor",
+  "version": "1.2.1",
+  "description": "MCP server for the Mamba Labs Influencer Change Monitor actor on Apify. A named list of creator handles in, one row per change since the previous run out.",
+  "mcpServers": {
+    "mcp-creator-change-monitor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-creator-change-monitor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
