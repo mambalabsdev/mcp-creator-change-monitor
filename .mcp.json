@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-creator-change-monitor"
+        "@mambalabsdev/mcp-creator-change-monitor@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
