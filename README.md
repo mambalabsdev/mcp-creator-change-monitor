@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Influencer Change Monitor](https://apify.com/mambalabs/creator-change-monitor) actor on Apify.
 
+![Influencer Change Monitor output sample](docs/screenshots/creator-change-monitor.png)
+
 A named list of creator handles in, one row per change since the previous run out, each with the follower change in number and percent.
 
 ## Install
