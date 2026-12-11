@@ -6,7 +6,7 @@
 
 MCP server for the Mamba Labs [Influencer Change Monitor](https://apify.com/mambalabs/creator-change-monitor) actor on Apify.
 
-A named list of creator handles in, one row per change since the previous run out.
+A named list of creator handles in, one row per change since the previous run out, each with the follower change in number and percent.
 
 ## Install
 
@@ -42,6 +42,7 @@ Recheck a named influencer watchlist and return what moved since the run before 
 | `handles` | array | no | One per line. A profile URL on any supported platform (https://www.tiktok.com/@name, https://www.instagram.com/name/, https://www.youtube.com/@name, a Pinterest, Twitch, or Threads profile, an Apple Podcasts show. |
 | `platforms` | array | no | Which platforms a bare @handle is looked up on. A full profile URL carries its own platform and ignores this. This actor does not search; pass the creators you want read. Supported: TikTok, Instagram, YouTube,. |
 | `check_links` | boolean | no | Rechecks newsletter status, products, and manager contact on every run. Uncheck for a follower and bio link only check at lower cost: the link columns then keep the values from the last run that read them, and no. Default `true`. |
+| `growth_alert_pct` | integer | no | Optional, a whole number of percent. A creator whose followers moved by at least this much since the previous run gets a `follower_growth` change row, up or down, charged as one change found. Leave empty for the default change types only. |
 | `match_agencies` | boolean | no | Matches the domain of a manager or business email against the bundled talent agency list and fills agency_name, agency_domain, and agency_match_method. Charged per matched row (event agency-match). Default `true`. |
 | `escalate_on_block` | boolean | no | On by default. A profile fetch that comes back as a bot detection page is retried once over the residential proxy. On Instagram the bio, bio link, and following are read from the profile page over residential when. Default `true`. |
 | `batch_size` | integer | no | Rows fetched at once. Leave empty for the measured per platform default; the measurement is in the README. Higher is faster and, above the measured point, loses rows. |
